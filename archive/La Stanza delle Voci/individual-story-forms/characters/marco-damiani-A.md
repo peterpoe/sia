@@ -1,0 +1,21 @@
+# Scheda Personaggio — Marco Damiani (Scrittore A)
+
+## Aspetto fisico
+
+Marco è alto, magro in modo disordinato — non slanciato, ma svuotato, come se il corpo si fosse ristretto intorno a uno scheletro rimasto della stessa taglia. Ha cinquantadue anni ma ne dimostra qualcuno di più: la pelle del viso è sottile e segnata, soprattutto intorno agli occhi, dove le rughe hanno la forma di parentesi che non si chiudono mai. I capelli, un tempo castano scuro, sono ora grigi alle tempie e sopra le orecchie, ancora folti ma sempre un po' troppo lunghi, come se tagliarli fosse un'incombenza che dimentica sistematicamente. Porta occhiali da lettura con montatura sottile in metallo scuro che gli scivolano sul naso; ha l'abitudine di spingerli su con il medio. Le mani sono il suo tratto più espressivo: dita lunghe, ossute, con le nocche pronunciate — mani da pianista mancato, sempre in movimento, che tamburellano, girano penne, sfogliano pagine. Veste in modo anonimo: maglioni informi, pantaloni di velluto consumati alle ginocchia, scarpe di camoscio che non lucida mai.
+
+## Background
+
+Nato a Ferrara nel 1974, figlio unico di un farmacista e di un'insegnante di lettere al liceo classico. Fu la madre — donna silenziosa e coltissima — a trasmettergli l'amore per le lingue e per la letteratura. Studiò Lingue e Letterature Straniere a Bologna, specializzandosi in germanistica, con una tesi su Paul Celan che il relatore definì "eccessivamente empatica". Rimase a Bologna. A ventotto anni sposò Silvia Mancini, architetta, donna energica e pragmatica, il suo opposto temperamentale. Il matrimonio funzionò finché ciascuno ebbe un proprio territorio: lui le parole, lei gli spazi. Quando i territori si svuotarono — nessun figlio, progetti professionali divergenti — restò solo silenzio condiviso. Il divorzio, consensuale e privo di drammi, fu firmato otto mesi prima dell'inizio della storia. Marco ha tradotto diciannove romanzi dal tedesco, tra cui opere di Sebald, Jenny Erpenbeck e Clemens Meyer. La sua traduzione di *Austerlitz* ricevette un premio minore ma prestigioso. Da oltre un anno non riesce a portare a termine una traduzione.
+
+## Tratti di personalità
+
+Marco è un uomo che ascolta troppo e parla troppo poco — un paradosso per chi vive di parole. Possiede un'intelligenza ricettiva, quasi osmotica: assorbe le atmosfere, i sottotesti, le sfumature emotive degli altri con una sensibilità che sconfina nella vulnerabilità. Questo lo rende un traduttore superbo ma un compagno difficile: tende a capire le persone meglio di quanto le persone desiderino essere capite, e poi a non dire nulla di ciò che ha compreso. È gentile ma distante, generoso ma evasivo. La sua debolezza principale è l'inerzia morale: di fronte a un conflitto preferisce il silenzio alla parola, la ritirata strategica allo scontro. È capace di sopportare condizioni insopportabili per anni pur di evitare una conversazione dolorosa. Il suo punto di forza è la tenacia sotterranea: quando qualcosa lo cattura — un testo, un mistero, una verità — vi si aggrappa con una determinazione che contraddice tutta la sua apparente passività. È proprio questa tenacia nascosta che lo spinge a indagare sulle voci del palazzo.
+
+## Particolarità
+
+Parla da solo quando traduce, provando le frasi ad alta voce, cercando il ritmo giusto — motivo per cui risponde alle voci del palazzo prima ancora di credere che siano reali. Beve caffè nero in quantità eccessive, sempre nella stessa tazza sbeccata che si è portato dalla vecchia casa. Ha l'abitudine di sottolineare i libri con una matita morbida e di scrivere commenti a margine in un misto di italiano e tedesco. Non cucina quasi mai: vive di tramezzini del bar sotto casa e di frutta comprata al mercato di via Clavature. Quando è nervoso si tocca il lobo dell'orecchio sinistro.
+
+## Altro
+
+Marco ha un rapporto irrisolto con la città di Ferrara e con la memoria della madre, morta cinque anni prima. Non è mai tornato nella casa di famiglia, che il padre ha venduto. Questo lutto non elaborato — un altro silenzio su cui non ha voluto posare lo sguardo — lo predispone ad accogliere le voci del palazzo come qualcosa di familiare piuttosto che di minaccioso: sono, in fondo, voci di persone che non ci sono più, e lui è un uomo che convive con le assenze.

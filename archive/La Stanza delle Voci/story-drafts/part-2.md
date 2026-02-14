@@ -1,0 +1,231 @@
+# La Stanza delle Voci — Parte 2
+
+---
+
+L'Archivio di Stato occupava un'ala di un ex convento in via Galliera, e quando Marco vi entrò per la prima volta — un martedì di novembre, con il cielo così basso che sembrava appoggiato sui tetti — pensò che fosse un posto fatto per persone come lui: gente che cerca le parole degli altri. L'odore lo colpì per primo: carta vecchia, colla arabica, un sentore minerale di inchiostro ferrogallico che gli ricordò le biblioteche universitarie della giovinezza, quando passava i pomeriggi a cercare le poesie di Celan nelle edizioni Suhrkamp e il mondo era una cosa che si poteva contenere tra due copertine. All'ingresso, una donna con gli occhiali a catena gli chiese cosa cercasse. Marco disse: «La storia di un palazzo. In via —» e diede l'indirizzo. La donna lo guardò con l'espressione paziente di chi riceve dieci richieste simili al giorno, scrisse qualcosa su un foglietto e gli indicò la terza sala a destra.
+
+Non sapeva cosa stesse cercando. Sapeva che la voce che si chiamava Lucia gli aveva detto *questa casa è stata mia*, e che un'altra voce — Sandro, il ragazzo dalle frasi taglienti — aveva parlato di una stanza nascosta e dei disegni di un bambino. Sapeva che il palazzo conteneva almeno un secolo di voci stratificate come strati geologici, e che Giulia, la portinaia, aveva detto *il palazzo se li mangia, i Montanari* con la naturalezza di chi enuncia una legge di natura. Ma il vuoto tra questi frammenti era enorme, e Marco era un uomo addestrato a lavorare con i vuoti — un traduttore non fa altro che riempire gli spazi tra una lingua e l'altra, e anche i silenzi tra le parole sono materiale.
+
+La sala di consultazione era una stanza alta e fredda, con tavoli di noce consunti e lampade verdi da biblioteca, e l'aria aveva la densità secca delle cose conservate troppo a lungo — carta, colla, polvere organica, il respiro fossile di tutti i documenti che nessuno aveva più aperto. Marco lavorava con la meticolosità del traduttore — la stessa attenzione alla sintassi delle date, alla grammatica delle firme, ai silenzi tra una registrazione e l'altra. I catasti gli diedero le ossa della storia: il palazzo era stato costruito nel 1738 per una famiglia patrizia, passato di mano tre volte nell'Ottocento, acquistato nel 1920 da un certo Ernesto Montanari, padre di Aldo, artigiano del ferro che aveva fatto fortuna con i cancelli delle ville fuori porta. I registri dello stato civile aggiunsero la carne: Aldo Montanari, nato nel 1918, tornitore alla Ducati. Sposato nel 1940 con Lucia Corsini, nata nel 1921, figlia di un tipografo. Una figlia, Adele, nata nel 1946. Adele mai sposata, mai trasferita, morta nel palazzo nel giugno dello stesso anno in cui Marco vi era entrato.
+
+Dei Ferro non c'era traccia nei documenti del palazzo. Marco li cercò altrove — negli elenchi delle deportazioni dall'Emilia-Romagna, nelle liste compilate dopo la guerra dalle comunità ebraiche, nei registri della Comunità israelitica di Bologna. Li trovò in un fascicolo grigio, sottile, con una copertina di cartone che si sfaldava ai bordi come una foglia secca. Il primo foglio era una comunicazione del dicembre 1943 — la schedatura degli ebrei residenti nel comune di Bologna. Il secondo era una nota del marzo 1944 — la segnalazione di «elementi sovversivi e soggetti di razza ebraica» con un indirizzo che Marco riconobbe con un colpo sordo sotto lo sterno: era il suo. Il terzo era un verbale di deportazione, datato 18 marzo 1944, con un errore di battitura nella data — *mzrzo* anziché *marzo* — e un elenco di nomi scritti a macchina: Ferro Samuel, nato a Bologna nel 1908, orologiaio. Ferro Rachel, nata Levi, 1912. Ferro Davide, 1938. Deportati dal carcere di San Giovanni in Monte. Destinazione Fossoli, poi Auschwitz. Nessun ritorno.
+
+Quell'errore, quella lettera sbagliata, fu la cosa che strinse la gola a Marco più di tutto il resto: la mano che aveva battuto quell'elenco non tremava per emozione ma per fretta o per stanchezza o per il freddo di un ufficio d'inverno, e in quella distrazione meccanica c'era tutta l'ordinarietà del male, la burocrazia che archivia le persone come si archiviano le bollette. Le tre righe con i nomi dei Ferro occupavano meno spazio sulla pagina di un indirizzo postale, e Marco le fissò finché le lettere smisero di essere lettere e divennero segni astratti, e poi tornarono a essere lettere, e ogni lettera conteneva un peso specifico che nessun alfabeto avrebbe dovuto sopportare.
+
+Samuel. Rachel. Davide. Sei anni.
+
+Marco chiuse il fascicolo con entrambe le mani — lentamente, come si chiude una porta dietro la quale qualcuno dorme — e restò seduto nella sala dell'Archivio mentre intorno a lui altri ricercatori sfogliavano altri fascicoli e la luce al neon ronzava con una frequenza che somigliava, se si ascoltava abbastanza a lungo, alla ninna nanna di Lucia.
+
+---
+
+Quella sera bussò alla guardiola di Giulia.
+
+Il vetro opaco della porta era illuminato dal riflesso arancione di una lampada da tavolo. Marco bussò con le nocche, piano, e sentì il fruscio delle ciabatte di feltro sul cotto prima che Giulia aprisse. Lo guardò con la testa leggermente inclinata, come si guarda qualcosa che ha cambiato posizione senza che nessuno l'abbia spostata.
+
+«Mi offre un caffè?» chiese Marco.
+
+Giulia non sorrise — non era una donna che sorridesse per convenzione — ma si spostò di lato per farlo entrare, e il gesto aveva la stessa qualità del caffè che preparava: senza fronzoli, senza zucchero, essenziale. La guardiola era lo spazio di sempre: la sedia impagliata, il termosifone in ghisa che ticchettava, il calendario dell'anno prima ancora appeso al chiodo, e quell'odore permanente di caffè, ottone e lana vecchia. Giulia mise la moka sul fornelletto elettrico e rimase in piedi con le mani nei taschini del grembiule. Non chiese perché fosse lì. Aspettò, e il suo aspettare era una forma di conversazione più eloquente di qualsiasi domanda.
+
+«I Ferro» disse Marco. «Una famiglia ebrea. Nascosta qui durante la guerra.»
+
+Le mani di Giulia nei taschini si mossero — una contrazione minima, come un pesce che guizza sotto la superficie dell'acqua. Versò il caffè — lo stesso caffè nero e denso dell'altra volta, lo stesso gesto preciso, la stessa tazzina con il bordo scheggiato — e glielo porse senza guardarlo.
+
+«Ha trovato i nomi» disse. Non era una domanda.
+
+«Samuel, Rachel, Davide Ferro.»
+
+Giulia bevve un sorso dal suo caffè. Poi, rivolta al termosifone come se parlasse a quello: «Mia madre era cugina di Aldo. Teresa Guizzardi. Aveva quattordici anni durante la guerra. Portava il pane.»
+
+«Sapeva?»
+
+«Mia madre sapeva e non sapeva. Come tutti, a quel tempo. Sapevi abbastanza per avere paura e non abbastanza per essere colpevole.» Giulia posò la tazzina sul davanzale della finestra cieca. «Damiani, perché mi chiede dei Ferro?»
+
+Marco esitò. Non poteva dirle delle voci — non perché temesse di non essere creduto, ma perché le parole per descrivere ciò che accadeva nello studio non esistevano ancora, o almeno non nella lingua che si parla tra estranei che bevono caffè in una guardiola sotto le scale.
+
+«Il palazzo me ne parla» disse, e scelse quella formula perché era vera in entrambi i sensi — quello letterale e quello che non poteva spiegare.
+
+Giulia lo guardò. I suoi occhi piccoli e scurissimi avevano la qualità delle cose che hanno assorbito troppa luce senza restituirla — come il cotto antico del pavimento, come le pareti del palazzo. Lo guardò a lungo, e Marco sostenne lo sguardo, e in quello scambio silenzioso passò qualcosa che nessuno dei due avrebbe saputo nominare: un riconoscimento, un accordo.
+
+«Adele non ne parlava mai» disse Giulia infine, con la voce abbassata quasi fino a un bisbiglio. «Ma non dormiva. Camminava di notte. La sentivo dal basso, i passi avanti e indietro, avanti e indietro. Si fermava sempre nello stesso punto.»
+
+«Quale punto?»
+
+«Il sottoscala. Il pianerottolo del primo piano. Ci stava ferma per minuti interi, e poi risaliva.» Giulia si voltò verso il lavandino, le mani già occupate a risciacquare le tazzine. Poi, con la disinvoltura chirurgica che le era propria — la frase importante sempre in coda, sempre buttata via come un dettaglio: «Il pannello nel sottoscala. Quello con la modanatura. Si sposta con un calcio.»
+
+Marco si voltò. Giulia gli stava già dando le spalle.
+
+«Buonanotte, Damiani.»
+
+---
+
+Non scese subito. Salì al terzo piano, si sedette nello studio con la schiena contro il muro che parlava, e aspettò. Le voci arrivarono attorno alle undici, come sempre — la ninna nanna, il brusio indistinto degli strati sovrapposti — e poi Lucia, con la sua nitidezza di ferro che si raffredda.
+
+«Hai cercato» disse.
+
+«Ho cercato. Ho trovato i nomi.»
+
+Un silenzio. Poi: «Dimmi.»
+
+«Samuel, Rachel, Davide Ferro. Deportati il 18 marzo '44.»
+
+La pausa che seguì fu diversa dalle altre — non il silenzio di chi sceglie le parole, ma il silenzio di chi le parole le ha già dette tutte, molti anni prima, e deve solo aspettare che il dolore passi di nuovo come un treno in un tunnel.
+
+«Davide aveva sei anni» disse Lucia. «Aveva paura del buio e dei gatti. Disegnava cavalli. Un giorno mi chiese se i cavalli possono volare e io gli dissi di sì, che ce ne sono di speciali, con le ali, perché in quel posto non potevo negargli niente, nemmeno i cavalli volanti.»
+
+La voce si abbassò fino a diventare quasi un soffio — il registro del suo turbamento più profondo, quello che Marco aveva imparato a riconoscere come si riconosce un cambio di tonalità in una partitura.
+
+«Devi scendere, Marco. Devi vederla.»
+
+«La stanza.»
+
+«Non è una stanza. È un buco. Ma è tutto quello che avevamo.»
+
+E poi Sandro, che irruppe come sempre — la scheggia polemica, il contraddittorio permanente — ma con una voce diversa, più bassa, svuotata del sarcasmo:
+
+«Ci sono stato anch'io. Nell'inverno del '77. Cercavo un'infiltrazione d'acqua e battevo sulle pareti con le nocche, come si fa, e a un certo punto il suono cambia — diventa vuoto. Ho dato un calcio al pannello e quello ha ceduto. Dentro era buio. Avevo un accendino e basta. Un accendino Bic arancione. Ricordo il colore.»
+
+«E cosa hai visto?»
+
+«I cavalli. Sotto la calce. Qualcuno li aveva coperti, strato dopo strato, come chi copre un cadavere con la terra. Ma erano ancora lì.» Una pausa. «Sono salito da Adele. Avevo venticinque anni, avevo letto Marx e Gramsci e tutti i volantini del mondo, e quando quella donna mi ha aperto la porta — aveva gli occhi di un animale in trappola — e ha cominciato a piangere senza fare rumore, come qualcuno che ha imparato a piangere così, senza suono, e mi ha detto *ti prego, non dire niente a nessuno*, me l'ha detto tre volte — tre volte — e io ho ceduto. Come un sasso nell'acqua. Senza rumore.»
+
+«Non era vigliaccheria» disse Lucia.
+
+«Ma senti — e cos'era?»
+
+«Pietà.»
+
+«La pietà è il lusso di chi non ha il coraggio.»
+
+Marco li ascoltò discutere nel buio dello studio, le due voci che si intrecciavano dentro la parete come le radici di due alberi che crescono nello stesso muro, e capì che quella discussione non avrebbe mai avuto una fine — che Lucia e Sandro erano condannati a ripeterla in eterno, o almeno finché qualcuno non avesse fatto ciò che nessuno dei due era riuscito a fare.
+
+Si alzò. Prese la torcia che teneva nel cassetto della scrivania. Uscì dall'appartamento, scese le scale.
+
+---
+
+Il pianerottolo del primo piano era diverso di notte. La luce del lucernario non arrivava fin lì, e l'unica illuminazione veniva da una lampadina a risparmio energetico che dava alla pietra serena un colore verdastro, da obitorio. Il sottoscala era uno spazio triangolare sotto la rampa che saliva al secondo piano, ingombro di scope e secchi di Giulia, e il pannello — una cornice rettangolare di legno scuro con una modanatura semplice — poteva sembrare un elemento decorativo, un frammento di boiserie superstite, niente di più.
+
+Ricordò le parole di Giulia — *si sposta con un calcio* — e colpì il bordo inferiore con il piede, un colpo secco. Il pannello cedette verso l'interno con un suono di legno che sfrega su pietra, un suono di cose che non vengono aperte da molto tempo.
+
+L'odore lo investì per primo. Un odore di calce vecchia, di polvere compressa, di aria che non aveva circolato da decenni — un odore che stringeva lo stomaco come una mano e che aveva una qualità quasi organica, come se lo spazio avesse trattenuto il respiro di chi lo aveva abitato e lo rilasciasse adesso tutto insieme, un fiato fossile, dolciastro e minerale.
+
+Marco accese la torcia e si abbassò. L'apertura era stretta — dovette entrare di fianco, con le spalle contratte — e lo spazio che trovò dall'altra parte era quello che Lucia aveva chiamato *un buco*: largo poco più di un metro, lungo forse tre, alto abbastanza per starci seduti ma non in piedi. Il pavimento era di cotto irregolare, scheggiato, e alcune mattonelle si muovevano sotto il peso della mano. Il soffitto era il fondo della rampa delle scale: travi di legno scuro, da cui pendevano ragnatele secche e sottili come capelli bianchi.
+
+Marco si sedette con le ginocchia piegate contro il petto. Il fascio della torcia percorse le pareti, e le pareti gli restituirono il racconto.
+
+I segni di unghie vennero per primi. Graffi paralleli nell'intonaco, quattro linee verticali e una diagonale — il gesto universale di chi conta i giorni. Ce n'erano decine, raggruppati in serie da cinque, ordinati come i numeri su un libro mastro. Marco li contò: centoventitré. Centoventitré giorni. Da settembre del '43 a marzo del '44 facevano circa sei mesi. Qualcuno aveva smesso di contare prima della fine.
+
+Sotto i segni, sotto gli strati di calce che li coprivano come sedimenti — uno bianco, uno grigio, uno bianco di nuovo, le mani successive delle generazioni che avevano coperto e ricoperto senza grattare, senza guardare — la torcia illuminò i disegni.
+
+Cavalli.
+
+Erano tracciati con qualcosa di scuro — carbone, forse, o l'inchiostro di una penna rubata dalla scrivania di Aldo — da una mano piccola e ostinata che non sapeva ancora disegnare ma sapeva esattamente cosa voleva disegnare. Cavalli con le zampe troppo lunghe, cavalli con le criniere verticali come fiamme, un cavallo con due cerchi sulla schiena che potevano essere ali. Un sole in alto, grande, con i raggi diritti come chiodi. E accanto ai cavalli, più in basso — dove un bambino di sei anni arriva con il braccio — una casa con il tetto a punta e una porta aperta, un rettangolo vuoto che era la cosa più eloquente dell'intero disegno: una porta aperta verso il fuori che quel bambino poteva immaginare ma non raggiungere. L'intero muro era una corsa — cavalli che galoppavano verso un punto oltre la calce, oltre il palazzo, verso una libertà disegnata con la fede cieca con cui i bambini disegnano il mondo: non come è, ma come dovrebbe essere.
+
+Marco si portò la mano alla bocca — non per sopprimere un suono, il suono non arrivò, restò bloccato da qualche parte tra il petto e la gola — ma per il gesto antico di chi si protegge dalla vista di qualcosa che è troppo per gli occhi. Sentì le lacrime arrivare senza preavviso — non pianto, non singhiozzo, solo gli occhi che si riempivano come un catino sotto una grondaia — e le lasciò scorrere perché in quello spazio non c'era nessuno davanti a cui trattenersi, solo un bambino morto ottant'anni prima che aveva disegnato la libertà sul muro della sua prigione con un pezzo di carbone, con la stessa ostinazione con cui tutti i bambini del mondo disegnano quando non hanno nient'altro.
+
+Le mani tremavano. Spostò il fascio della torcia lungo il battiscopa e notò una mattonella diversa dalle altre — più chiara, leggermente sollevata su un bordo, come se fosse stata rimossa e riposizionata molte volte. Infilò le dita sotto il bordo e la mattonella si sollevò con facilità, quasi con gratitudine, come una cosa che aspettava da tempo di essere mossa.
+
+Sotto c'era un involto di carta oleata, ingiallita, fragile. Conteneva due cose: un quaderno piccolo con la copertina nera di cartone, del tipo che si comprava nelle cartolerie prima della guerra, e una lettera piegata in quattro, in una busta senza indirizzo.
+
+---
+
+Marco aprì il quaderno con le dita che tremavano. La calligrafia era minuta, precisa, febbrile: la scrittura di qualcuno che scrive al buio o quasi al buio, con la luce di una candela tenuta bassa per non farsi vedere. La prima pagina portava una data:
+
+*12 settembre 1943. Sono arrivati stanotte. Samuel ha bussato alla porta del cortile, quella che dà sulla viuzza, alle undici passate. Rachel aveva il bambino in braccio che dormiva, con la testa sulla spalla di lei, e la faccia del bambino era tranquilla come possono esserlo solo le facce dei bambini che non sanno. Gli ho fatto segno di non parlare. Li ho portati giù, nel vano. Aldo non ha detto niente. Non ha detto né sì né no. Ha guardato Samuel entrare nel vano e ha chiuso il pannello da fuori e poi è andato a dormire. Ho pensato: non ha detto no. È già qualcosa.*
+
+Le pagine che seguivano erano il diario di Lucia Montanari — scritto nei mesi della clandestinità con la disciplina spietata di chi sa che le parole sono l'unica cosa che non possono rubarle. Scriveva di notte, quando i Ferro dormivano nel vano e Aldo russava al piano di sopra e il palazzo era così silenzioso che il fruscio della penna sulla carta sembrava un grido. Marco leggeva accovacciato nel vano segreto, nella stessa posizione in cui Lucia doveva averle scritte — le ginocchia piegate, la schiena contro la parete, la luce insufficiente — e aveva la sensazione di star traducendo qualcosa, non da una lingua all'altra ma da un tempo all'altro, dal silenzio alla voce. Era il suo mestiere, dopotutto. Era sempre stato il suo mestiere.
+
+*28 ottobre. Davide non vuole più mangiare. Rachel dice che ha paura del buio, ma io credo che abbia paura del silenzio. I bambini hanno paura del silenzio più che del buio — il buio si può popolare di mostri e avventure, il silenzio non si può popolare di niente. Gli ho dato un pezzo di carbone e gli ho detto: disegna. Ha disegnato un cavallo. Poi un altro. Poi mi ha guardato e ha detto: «Questo è il cavallo che ci porta via.» Gli ho detto: «Dove ci porta?» E lui: «Fuori.»*
+
+*12 novembre. Stanotte ho sentito le camionette. Samuel non ha dormito. Rachel pregava in silenzio muovendo le labbra senza suono. Davide dormiva. Invidio chi dorme.*
+
+*4 gennaio 1944. Aldo non mi guarda più negli occhi. Non è la paura — la paura la conosco, ha un odore e non è quello. È un'altra cosa. Come quando tieni un oggetto in mano da troppo tempo e non senti più il peso, ma sai che è lì.*
+
+*22 febbraio. Davide mi ha chiesto dove vanno i cavalli quando muoiono. Gli ho detto che vanno in un prato grande. Mi ha chiesto se anche le persone vanno nello stesso prato. Ho detto di sì. Ha sorriso. È il sorriso che mi uccide.*
+
+Marco chiuse il quaderno. Lo chiuse con le due mani, premendo le dita sulla copertina nera come se potesse impedire a quelle parole di raggiungere l'aria. Ma erano già uscite — dentro di lui, nella parte della testa che non parla — e sapeva che non se ne sarebbero andate.
+
+La busta era sotto il quaderno, più piccola, di carta gialla. Conteneva un foglio solo — piegato in quattro, con una calligrafia diversa da quella di Lucia. Più grande, incerta, le lettere formate con lo sforzo di chi non è abituato a scrivere — una calligrafia da tornitore, da mani che pensano in metallo e non in inchiostro.
+
+Marco la riconobbe prima di leggerla. La calligrafia di Aldo.
+
+Tre righe. Solo tre righe, in fondo alla pagina, con il resto del foglio bianco sopra come un cielo vuoto:
+
+*Non potevo lasciarti morire. Se questo è un peccato allora sono dannato. Ma tu sei viva.*
+
+Alla prima lettura le parole erano solo parole. Alla seconda divennero una confessione. Alla terza, un grido. Alla quarta, un silenzio — il silenzio di un uomo che non possiede gli strumenti per dire ciò che ha fatto e tenta comunque, con tre frasi, di contenere l'incontenibile.
+
+Aldo aveva tradito i Ferro.
+
+Marco appoggiò la fronte contro la parete del vano — la stessa parete contro cui Davide disegnava i cavalli e Rachel pregava senza voce — e sentì la verità farsi strada nella sua comprensione non come un pensiero ma come una nausea, il tipo di nausea che viene quando il corpo capisce qualcosa prima della mente. L'ultimatum. La denuncia. I Ferro portati via in una mattina di marzo. Samuel, l'orologiaio. Rachel. Davide e i suoi cavalli volanti. Portati via perché un uomo li aveva scambiati con la vita della donna che amava — non per odio, non per denaro, non per viltà, ma per un amore così assoluto e così privo di immaginazione da diventare il più efficiente degli strumenti di morte.
+
+Fu allora che la voce di Lucia arrivò — non dal muro sopra di lui, non dalla tromba delle scale, ma da dentro il vano stesso, come se le pareti di quello spazio angusto fossero la cassa armonica di uno strumento che aveva suonato per settant'anni senza che nessuno lo sentisse.
+
+«Adesso sai» disse Lucia.
+
+Marco non rispose. Teneva il quaderno e la lettera sulle ginocchia come oggetti sacri, oggetti esplosivi.
+
+«Non lo seppi mai con certezza» continuò Lucia. «Non mi disse mai cosa aveva fatto. Ma quando tornai dal vano, quel giorno di marzo, e il vano era vuoto — vuoto come una bocca da cui hanno strappato i denti — e Aldo era seduto in cucina con le mani in grembo, le stesse mani che riparavano tutto, che aggiustavano il mondo un bullone alla volta, e quelle mani non si muovevano... Capii. Non con la ragione. Con lo stomaco.»
+
+«E non glielo dicesti mai.»
+
+«Gli tolsi tutto il resto. Smisi di toccarlo. Smisi di guardarlo a tavola. Trasformai il nostro matrimonio in una cella — due persone nella stessa stanza che fingono che l'altra non esista. Per trent'anni. Trent'anni di punizione senza processo, senza verdetto, senza la parola che avrebbe dato un nome alla cosa. Perché se l'avessi detto — *so cosa hai fatto* — sarebbe diventato reale, e se diventava reale avrei dovuto scegliere: restare o andare. E io non ero capace di nessuna delle due.»
+
+La voce si interruppe. Nel silenzio, Marco sentì il ticchettio remoto del termosifone di Giulia, due piani più in basso, trasmesso dalle pareti portanti del palazzo come un battito cardiaco lontano.
+
+«Perché?» chiese Marco. «Perché non dirlo?»
+
+«Perché Adele aveva due anni. Perché se dicevo, Aldo finiva in prigione o peggio, e Adele restava senza padre. E perché —» una pausa che aveva la qualità di un respiro interrotto «— perché non ero sicura di cosa avrei fatto io, al suo posto. Non sono mai stata sicura. E questo è il peggior castigo.»
+
+---
+
+Marco risalì nell'appartamento con le mani sporche di calce e le ginocchia doloranti. Si sedette alla scrivania, posò il quaderno e la lettera accanto al portatile aperto sulla traduzione interrotta, e per un momento i due testi — la frase tedesca sullo schermo e le tre righe di Aldo sulla carta gialla — gli sembrarono la stessa cosa: parole che qualcuno aveva scritto nella speranza impossibile che qualcun altro le sentisse.
+
+Il silenzio che aveva abitato il palazzo per settant'anni — il silenzio tra Lucia e Aldo, tra Adele e la verità, tra Sandro e la sua resa — era lo stesso silenzio che Marco conosceva fin troppo bene, perché era il silenzio che aveva abitato il suo matrimonio con Silvia. Vent'anni di parole non dette. Vent'anni a scegliere la quiete anziché la verità, a tradurre le voci degli altri per non dover ascoltare la propria.
+
+---
+
+Il giorno dopo tornò da Giulia.
+
+Questa volta fu lei a offrire il caffè prima che lui lo chiedesse — la moka era già sul fuoco quando bussò, come se lo avesse sentito scendere le scale, tre piani, sessanta gradini, il cotto che scricchiola sotto i piedi. Marco pensò che Giulia ascoltava il palazzo con la stessa attenzione con cui lui ascoltava le voci — solo che lei lo faceva da trent'anni e non aveva bisogno di fantasmi per sapere cosa succedeva dietro ogni porta.
+
+Si sedettero — Marco sulla sedia impagliata, Giulia in piedi come sempre.
+
+«L'ho trovata» disse Marco. «La stanza.»
+
+Giulia annuì. Non chiese cosa avesse trovato. Chiese: «E com'è?»
+
+Marco pensò alla domanda. Non *cosa c'è*, ma *com'è*. Come se lo spazio avesse una qualità emotiva, un carattere, come una persona.
+
+«Piccola» disse. «Più piccola di quanto si possa immaginare per tre persone. E c'è un bambino che ha disegnato dei cavalli sul muro.»
+
+Le mani di Giulia, nelle tasche del grembiule, si fermarono. Per un istante il suo viso — largo, compatto, blindato da settant'anni di discrezione — si aprì, e Marco vide passarci qualcosa che assomigliava non al dolore ma al sollievo: il sollievo di chi sorveglia un segreto da tutta la vita e finalmente sente qualcun altro pronunciarlo.
+
+«Mia madre li aveva visti» disse Giulia, e la voce era così bassa che Marco dovette sporgersi per sentirla. «I cavalli. Me lo disse una volta sola, quando ero ragazzina. Disse: *c'è un bambino che ha disegnato dei cavalli in quel palazzo, e nessuno li vede.* Non mi disse altro. Non le chiesi altro. Eravamo fatte così: una frase e via, e il resto lo capivi o non lo capivi, affar tuo.»
+
+«Giulia, c'è anche un quaderno. E una lettera.»
+
+Il silenzio che seguì fu di quelli che hanno un peso fisico. Giulia prese la tazzina di caffè, la guardò, la rimise giù.
+
+«Una lettera di Aldo» aggiunse Marco.
+
+«Non me lo dica.»
+
+Marco accettò il confine. Non perché fosse d'accordo — qualcosa in lui, la parte che aveva ascoltato Sandro la sera prima, voleva insistere, voleva aprire quella busta di parole come aveva aperto il pannello nel sottoscala — ma perché capì che Giulia aveva bisogno di arrivare alla verità con i suoi tempi, e che forzarla sarebbe stato una violenza travestita da giustizia.
+
+«Va bene» disse. «Non adesso.»
+
+Giulia lo guardò, e per la prima volta i suoi occhi piccoli e densi non lo soppesavano ma lo ringraziavano — non con la gratitudine di chi riceve un dono, ma con la gratitudine più rara di chi viene capito senza doversi spiegare.
+
+«Damiani» disse, e poi si corresse — e Marco non era sicuro che la correzione fosse intenzionale o un lapsus del tipo che rivela ciò che le intenzioni nascondono: «Marco. Questo palazzo ha delle storie che pesano.»
+
+Era la prima volta che lo chiamava per nome.
+
+Marco finì il caffè. Le mani non gli tremavano più.
+
+Risalendo le scale — i gradini concavi, la luce lattiginosa del lucernario, la ringhiera che vibrava sotto la mano con la sua nota bassa — pensò che Giulia e Lucia erano le due facce della stessa medaglia: una parlava dal fondo dei muri, l'altra taceva dalla guardiola sotto le scale, e lui stava nel mezzo, come un traduttore sta nel mezzo tra due lingue, e il suo compito — forse l'unico compito che gli restasse — era trovare le parole che collegassero quei due silenzi.
+
+Nel suo studio, il portatile aspettava con la traduzione aperta. La frase tedesca brillava sullo schermo. *Die Stimmen kamen aus den Wänden.* Le voci venivano dai muri. Marco si sedette, si tolse gli occhiali con una mano sola, e per la prima volta in mesi non cercò le parole italiane per quella frase. Cercò invece le parole per un'altra storia — una storia di cavalli disegnati nel buio, di una ninna nanna che non smetteva di suonare, di un uomo che aveva scambiato tre vite per una e di un palazzo che non aveva dimenticato il prezzo.
+
+Posò le mani sulla tastiera. Non scrisse. Non ancora. Ma le mani erano lì, le dita lunghe e ossute immobili sui tasti, e l'intenzione di scrivere — che è diversa dallo scrivere, come ascoltare è diverso dal sentire — quella c'era, e tremava come una nota appena percossa che non si è ancora decisa a diventare musica.
+
+Fuori dalla finestra aperta, Bologna si avviava verso sera. E nel muro, sottilissimo, il filo della ninna nanna di Lucia ricominciò — circolare, ostinata, fedele — come il battito di un cuore che non ha ancora imparato a fermarsi.

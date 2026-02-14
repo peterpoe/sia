@@ -1,0 +1,22 @@
+# Scheda Personaggio — Lucia Montanari (Scrittore C)
+
+## Aspetto fisico
+
+Lucia è una donna minuta, quasi fragile nell'ossatura, ma con una postura rigida che le conferisce un'autorità involontaria — la schiena dritta di chi ha imparato presto a non piegarsi. Ha il viso stretto, con zigomi alti e pronunciati che le danno un'aria slava, ereditata da una nonna triestina. Gli occhi sono grigio-verdi, chiarissimi, con qualcosa di acquatico: occhi che sembrano sempre sul punto di dire ciò che la bocca trattiene. I capelli, nei suoi anni da giovane donna durante la guerra, sono neri e fitti, portati raccolti in una treccia severa che le scopre la nuca sottile. Ha le mani piccole ma sorprendentemente forti, con le unghie tagliate cortissime — mani da lavoro, mani che sanno impastare il pane e anche cucire per ore senza tremare. Un dettaglio che la distingue: una cicatrice bianca, sottile come un filo, che le attraversa il sopracciglio sinistro — ricordo di una caduta da bambina dal muretto dell'orto, ma che in età adulta le conferisce un'aria interrogativa permanente, come se avesse sempre una domanda che non pone.
+
+## Background
+
+Nata a Bologna nel 1921, figlia di un tipografo anarchico e di una sarta. Crebbe tra l'odore dell'inchiostro e il rumore delle macchine da cucire, in una casa dove si parlava di politica a tavola e si nascondevano volantini sotto le assi del pavimento. Non frequentò l'università — il padre non poteva permetterselo — ma leggeva con voracità disordinata: romanzi russi, manuali di botanica, poesie di Antonia Pozzi. Sposò Aldo Montanari nel 1940, a diciannove anni, più per sfuggire all'asfissia della casa paterna che per amore, anche se l'amore venne poi, obliquo e silenzioso. Quando nel settembre 1943 i tedeschi occuparono Bologna, Lucia aveva ventidue anni e una figlia neonata, Adele. Decise da sola — senza consultare Aldo, senza esitare — di nascondere i Ferro, vicini di pianerottolo, nel vano tra le pareti portanti del primo piano. Non lo fece per eroismo ma perché il piccolo Davide aveva la stessa età che avrebbe avuto un fratello morto alla nascita due anni prima.
+
+## Tratti di personalità
+
+Lucia è una donna che pensa per immagini e agisce per istinto morale — non per principio astratto ma per una specie di urgenza fisica: il torto le provoca una reazione quasi corporea, uno spasmo allo stomaco che la costringe a muoversi. È ostinata fino alla crudeltà con sé stessa: quando prende una decisione non torna indietro, anche se il costo è altissimo. Ha un coraggio sconsiderato che non somiglia al coraggio dei soldati — è il coraggio quieto, domestico, di chi nasconde una famiglia ebrea e poi va a fare la fila per il pane come se nulla fosse. Tuttavia questa forza ha un rovescio velenoso: Lucia non sa perdonare. Non Aldo, non sé stessa. Dopo la deportazione dei Ferro, il sospetto che fosse stato il marito a tradirli si installò in lei come una scheggia e non uscì più. Non accusò mai Aldo apertamente — ma smise di toccarlo, di guardarlo negli occhi durante i pasti, di pronunciare il suo nome se non strettamente necessario. Trasformò il matrimonio in un esilio condiviso, e in questo fu spietata.
+
+## Particolarità
+
+Lucia canta. È il suo tratto più riconoscibile: canticchia sempre, sotto voce, ninne nanne e canzoni popolari dell'Appennino bolognese — melodie che ha imparato dalla madre e che usa come un respiro supplementare, un modo per occupare il silenzio senza doverlo riempire di parole. Nella stanza segreta cantava pianissimo per calmare Davide, e questa ninna nanna è la voce più persistente che Marco sente attraverso le pareti del palazzo. Ha inoltre un'abitudine singolare: quando è turbata, conta gli oggetti intorno a sé — piatti, bottoni, mattonelle — come se l'enumerazione delle cose concrete potesse riordinare il caos interiore.
+
+## Altro
+
+La voce di Lucia nel palazzo non è un fantasma nel senso tradizionale: è un'impronta emotiva, un residuo di intensità. Le pareti hanno assorbito la sua presenza perché nessuno ha abitato quel palazzo con altrettanta ferocia e altrettanto dolore. Lucia morì nel 1982, sei anni dopo Aldo, senza aver mai parlato apertamente della vicenda dei Ferro — nemmeno con Adele. Portò il suo sospetto nella tomba come un gioiello nascosto nella fodera di un cappotto: sempre addosso, mai visibile. Il suo rapporto con la figlia fu segnato da questa omissione: amava Adele intensamente, ma non riusciva a guardarla senza vedere in lei anche il volto di Aldo, e dunque il tradimento.
+

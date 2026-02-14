@@ -1,0 +1,22 @@
+# Scheda Personaggio — Giulia (Scrittore C)
+
+## Aspetto fisico
+
+Giulia ha settant'anni e un corpo che smentisce ogni cliché della portinaia: è alta, quasi un metro e settantacinque, con una struttura ossea larga che le conferisce un'autorità fisica prima ancora che verbale. Ha il viso largo, slavato dal tempo ma non molle — la pelle tirata sugli zigomi come una tela su un telaio. Gli occhi sono grigio-verdi, acquosi, con qualcosa di rapace nell'immobilità con cui fissano. Non sorride mai mostrando i denti — ha un sorriso che resta tutto nella piega delle labbra, stretto e obliquo, che potrebbe significare qualsiasi cosa. Le mani sono enormi per una donna, rosse e screpolate, con le dita tozze ma sorprendentemente agili: mani che hanno lavato scale, girato chiavi, e tenuto chiuse troppe porte. Porta sempre un grembiule blu scuro sopra i vestiti, anche quando non sta lavorando, come un'uniforme da cui non riesce — o non vuole — separarsi. I capelli, bianchi e radi, li tiene cortissimi, quasi rasati dietro la nuca: una vanità rovesciata, un rifiuto della femminilità ornamentale che è esso stesso una dichiarazione.
+
+## Background
+
+Giulia è nata nel palazzo nel 1956, nell'appartamento al piano terra dove vive tuttora. Sua madre, Bice, era la figlia di una cugina di Rachel Ferro. Bice era stata bambina durante la guerra: sapeva che i Ferro erano stati nascosti, sapeva che non erano tornati, e portò quel sapere come una malattia ereditaria che non si manifesta ma corrompe il sangue. Sposò il portiere del palazzo — il padre di Giulia — forse per restare vicina al luogo dove i suoi parenti erano scomparsi, forse per un istinto di sorveglianza che scambiò per amore. Giulia crebbe dunque nella guardiola come in un osservatorio: vide Adele invecchiare nel silenzio, conobbe Sandro di vista — un ragazzo che saliva le scale a due a due —, assistette alla lenta pietrificazione del palazzo e della sua storia. Ereditò il ruolo di portinaia come si eredita un debito. Non si sposò mai. Non per vocazione alla solitudine, ma perché a un certo punto smise di cercare: la guardiola era diventata la sua postazione, e abbandonarla le sembrava un tradimento verso tutti quelli che non avevano potuto andarsene.
+
+## Tratti di personalità
+
+Giulia è un'archivista del non detto. Possiede un'intelligenza laterale, diffidente, da autodidatta: legge poco ma osserva tutto, e la sua memoria è di una precisione feroce — ricorda chi è entrato nel palazzo il mercoledì di tre settimane prima, l'ora esatta in cui Adele smise di scendere le scale, il giorno in cui le luci del secondo piano restarono accese tutta la notte nel 1977. Non è gentile. La gentilezza è un lusso di chi può permettersi di essere frainteso, e Giulia non se lo permette. È brusca, categorica, a tratti crudele nella franchezza con cui liquida le domande che considera inutili. Ma offre il caffè — sempre — e quell'offerta è il suo unico linguaggio d'affetto, il gesto con cui apre una porta che le parole tengono chiusa. Con Marco è inizialmente ostile: vede in lui un altro inquilino di passaggio, un corpo estraneo che disturba l'equilibrio muto del palazzo. Poi riconosce in lui qualcosa di familiare — l'espressione di chi ascolta qualcosa che gli altri non sentono — e comincia a parlargli per frammenti, saggiandolo come si saggia il ghiaccio con il piede. La sua paura non è che la verità venga detta: è che, una volta detta, non cambi niente.
+
+## Particolarità
+
+Giulia tiene un quaderno dove annota gli orari di entrata e uscita di tutti i condomini — un'abitudine ereditata dal padre che è diventata un rituale ossessivo, quasi liturgico. I quaderni risalgono a decenni: ne ha un cassetto pieno, una cronaca involontaria del palazzo scritta in cifre e abbreviazioni. Quando è nervosa, lucida le maniglie di ottone dell'androne — un gesto che compie con una concentrazione furiosa, come se il rame potesse restituirle qualcosa. Non alza mai la voce: bisbiglia quando è arrabbiata, e quel bisbiglio è più spaventoso di qualsiasi grido.
+
+## Altro
+
+Giulia è l'unico personaggio vivente a sapere — o intuire — che le voci nel palazzo esistono: non le sente, ma ha visto troppi inquilini parlare da soli, ha notato come certi appartamenti respingano chi vi abita. Per lei il palazzo non è infestato: è semplicemente pieno, come una spugna satura. Quando Marco le consegna il quaderno di Lucia e le lettere, la vera domanda che Giulia deve affrontare non è cosa farne, ma se la sorveglianza di una vita intera sia stata custodia o prigionia.
+

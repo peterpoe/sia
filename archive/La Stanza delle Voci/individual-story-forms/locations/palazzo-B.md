@@ -1,0 +1,51 @@
+# Scheda Luogo — Il Palazzo e l'Appartamento di Marco
+
+## Il palazzo come strumento acustico
+
+Il palazzo è un organismo costruito per risuonare. Questo è il dato architettonico che precede ogni significato simbolico, e che andrebbe compreso prima di tutto il resto: un edificio settecentesco nel centro di Bologna, a pochi passi da Piazza Santo Stefano, con muri portanti di settanta centimetri e intercapedini irregolari tra le pareti interne, è — dal punto di vista della fisica del suono — una cassa armonica accidentale. I costruttori non lo sapevano. I Montanari che vi abitarono per un secolo non lo capirono. Ma le voci che Marco sente non sono un miracolo che si manifesta *nonostante* la struttura: sono un miracolo che si manifesta *attraverso* di essa.
+
+## Caratteristiche fisiche
+
+L'edificio ha quattro piani fuori terra più una cantina con volta a botte che nessuno usa da decenni. La facciata è intonacata in un giallo ocra che a Bologna chiamano *giallo Montanari* senza sapere perché — un color tuorlo sbiadito con chiazze di umidità ascendente che, nei mesi invernali, formano mappe di continenti immaginari all'altezza del pianterreno. Il portone è un arco a tutto sesto con battenti di legno scuro, consumati e levigati da generazioni di mani. Dentro, l'androne è largo e freddo, pavimentato a cotto esagonale, con un soffitto a cassettoni dipinti — fiori e grottesche ormai quasi illeggibili — e una guardiola vetrata sulla destra dove Giulia presiede come una vestale del catasto.
+
+La scala è il cuore verticale del palazzo: tre rampe larghe con gradini di arenaria consumati al centro da secoli di passi, una ringhiera di ferro battuto con volute settecentesche e un corrimano di legno talmente unto da sembrare vivo al tatto. La tromba delle scale è aperta fino al lucernario in cima, un grande occhio quadrato che lascia cadere una luce lattiginosa secondo l'ora e la stagione. Questa apertura verticale è il primo condotto acustico del palazzo: ogni suono — un colpo di tosse, una porta, una frase pronunciata in un appartamento — sale lungo le rampe come fumo in un camino. Chi abita al terzo piano sente vivere tutto l'edificio sotto di sé.
+
+L'appartamento di Marco, al terzo piano, ha soffitti alti tre metri e sessanta con cornici di stucco a motivi vegetali — foglie d'acanto e grappoli che emergono dagli angoli come escrescenze naturali dell'intonaco. Cinque stanze disposte in enfilade: ingresso, soggiorno, studio, camera da letto, cucina. I pavimenti sono in cotto originale, irregolare, che scricchiola sotto i piedi in punti sempre diversi, come se il palazzo cambiasse opinione su dove sostenere il peso. Le finestre sono alte e strette, con persiane di legno gonfiate dall'umidità che non chiudono mai completamente — e attraverso quelle fessure entrano lame di luce e frammenti del rumore della strada: le voci del mercato in Santo Stefano, il rombo dei motorini, le campane.
+
+I muri mostrano le ferite della storia domestica. Rettangoli più chiari dove pendevano i quadri di Adele, un chiodo arrugginito all'altezza sbagliata, la traccia di uno scaffale rimosso. Lo studio — la stanza dove Marco lavora e dove le voci sono più forti — ha una parete interna che confina con il vano scale: è questa parete, sottile rispetto alle altre, attraversata da tubature antiche e percorsa da crepe capillari, a funzionare come membrana. Marco lo capirà solo gradualmente: quella parete non separa, trasmette.
+
+## Il vano segreto
+
+Al primo piano, nascosto da un pannello nel sottoscala, si apre il vano dove furono nascosti i Ferro. È uno spazio angusto — due metri per uno e mezzo, alto poco più di un metro e settanta — ricavato tra due muri portanti con una maestria rozza che racconta l'urgenza con cui fu costruito. L'intonaco è graffiato: segni di unghie vicino all'angolo in basso, dove qualcuno — Rachel? Samuel? — si aggrappava nel buio durante i rastrellamenti. Sotto strati di calce applicata negli anni successivi, i disegni di Davide sopravvivono come fossili nell'arenaria: cavalli stilizzati, un sole con le gambe, una casa con il tetto a punta che non assomiglia al palazzo. Sotto una mattonella smossa, il quaderno di Lucia e le lettere.
+
+Questo vano è il punto zero dell'acustica del palazzo. Le pareti portanti che lo delimitano si prolungano fino al tetto, attraversando tutti i piani. Il suono viaggia lungo queste dorsali di pietra e mattoni con una fedeltà che nessun architetto ha progettato: le voci si infilano nelle microfratture della muratura come acqua nei capillari del terreno, salgono, si disperdono, riaffiorano. Il vano segreto è la bocca dello strumento; l'appartamento di Marco, tre piani sopra, è il padiglione auricolare.
+
+## Atmosfera
+
+L'appartamento ha l'odore dei luoghi svuotati: polvere di intonaco, legno vecchio, un sentore dolciastro di cera da pavimenti che nessuno applica più ma che i cotti hanno assorbito in sessant'anni di manutenzione. D'inverno si aggiunge un'umidità penetrante che sale dalle fondamenta e si condensa sui vetri, e l'odore cambia: diventa minerale, profondo, quasi geologico — l'odore della pietra che respira. La luce naturale è scarsa: le stanze in enfilade si illuminano solo dalle due estremità, e le stanze centrali — il soggiorno e lo studio — vivono in una penombra perenne che Marco impara ad abitare come uno stato d'animo.
+
+Il silenzio dell'appartamento non è mai vuoto. C'è sempre il ticchettio irregolare delle tubature, il respiro dei muri che si contraggono con il freddo, il lamento sottilissimo delle persiane. Di notte questi suoni si amplificano: il palazzo diventa una macchina sonica, un organismo le cui funzioni vitali — dilatazione termica, circolazione dell'acqua, cedimento dei materiali — producono un mormorio costante che è già linguaggio prima ancora che le voci vi si sovrappongano. Quando le voci arrivano, non irrompono: *emergono* dal tessuto sonoro del palazzo come figure da uno sfondo, come un motivo musicale che c'era già nella trama armonica e che l'orecchio riconosce solo quando è pronto.
+
+## Significato narrativo
+
+Il palazzo è il terzo protagonista della storia, dopo Marco e il silenzio. Funziona narrativamente su tre livelli. Primo: è l'archivio fisico della vicenda — le sue pareti contengono letteralmente la storia dei Ferro, il quaderno di Lucia, i disegni di Davide. Secondo: è il meccanismo che rende possibile il fantastico — le voci non hanno bisogno di una spiegazione soprannaturale perché l'edificio stesso, con la sua struttura di intercapedini e muri portanti e condotti d'aria, offre un'ambiguità sufficiente. Il lettore può credere ai fantasmi o alla fisica: il palazzo consente entrambe le letture. Terzo: è lo specchio del protagonista — un involucro che ha assorbito decenni di voci altrui senza produrne di proprie, esattamente come Marco, il traduttore che ha passato la vita a dare forma alle parole degli altri e ha perso le sue.
+
+Il palazzo è anche una metafora della traduzione. Un edificio settecentesco che continua a esistere nel ventunesimo secolo è un testo che è stato tradotto più volte: ristrutturazioni, adattamenti, sovrapposizioni. Le voci che Marco sente sono le versioni precedenti del testo che traspaiono sotto l'intonaco della versione corrente — come il tedesco sotto l'italiano, come Celan sotto la prosa.
+
+## Come cambia durante la storia
+
+All'inizio il palazzo è ostile: freddo, troppo grande, pieno di assenze. Le ombre dei quadri rimossi sono cicatrici, l'aria è stagna, gli scricchiolii sono sinistri. Marco vi abita come un intruso, un inquilino che occupa lo spazio senza possederlo. Poi, gradualmente, man mano che le voci si manifestano e Marco comincia ad ascoltarle, il palazzo diventa complice. La penombra dello studio non è più minacciosa ma intima — il buio necessario perché le voci si facciano sentire, come il buio di una camera oscura dove le immagini affiorano. Le crepe nei muri cessano di essere segni di decadenza e diventano tramiti, canali di comunicazione.
+
+La notte del temporale — il climax — il palazzo si scatena: le persiane sbattono, l'acqua scroscia nelle grondaie, le voci si sovrappongono in un coro caotico dove passato e presente si confondono. L'edificio diventa un corpo in crisi, uno strumento suonato da troppe mani contemporaneamente. Poi, quando Marco comincia a scrivere, il palazzo si placa. Non tace — non tacerà mai — ma il mormorio si distende, si fa dolce, come il ronzio di un alveare dopo l'agitazione. Nell'ultima scena il palazzo è diventato una casa: non accogliente, non comodo, ma *abitato*, nel senso più forte del termine. Marco ha smesso di essere un inquilino e è diventato un ascoltatore, e il palazzo ha trovato infine qualcuno disposto a ricevere ciò che ha da dire.
+
+## Dettagli memorabili
+
+Le cicatrici rettangolari lasciate dai quadri di Adele: forme chiare sull'intonaco più scuro, come finestre che si aprono su un tempo precedente. Marco le fissa la prima sera e pensa: *qualcuno ha guardato queste pareti per trent'anni, e io non so nemmeno cosa vedesse*.
+
+Il corrimano della scala, lucidato da generazioni di palmi: un oggetto che ha toccato la pelle di tutti coloro le cui voci Marco adesso sente. È il punto di contatto fisico tra i vivi e i morti, l'unico luogo del palazzo dove il tempo è misurabile in usura.
+
+La mattonella smossa nel vano segreto: un difetto minuscolo, un centimetro di gioco, che custodisce le prove di un tradimento e di un amore. Tutta la storia è contenuta in quello scarto fra la mattonella e il pavimento — in ciò che non combacia, in ciò che non è stato sigillato.
+
+La luce del lucernario nella tromba delle scale: a mezzogiorno d'estate cade come un pozzo rovesciato, illuminando un quadrato di cotto al pianterreno; d'inverno è una macchia grigia e mobile che si sposta sulle pareti come la lancetta di un orologio malato. Giulia regola le proprie giornate su quella luce come un contadino sul sole.
+
+Lo scricchiolio del pavimento nello studio: un punto preciso, davanti alla parete-membrana, dove il cotto cede di mezzo centimetro sotto il peso. Marco lo chiama mentalmente *la soglia* — e nota che le voci si fanno più nitide ogni volta che ci si ferma sopra, come se il palazzo registrasse la sua presenza e rispondesse al peso del suo corpo.
