@@ -1,0 +1,3 @@
+# Subject
+
+A woman in her late thirties, a marine biologist, returns to the remote coastal town where she grew up to sort through her recently deceased mother's belongings. In the attic she discovers a collection of hand-drawn maps her mother made over decades — maps of the local tidal pools, each annotated with cryptic personal notes that seem to chart not just the pools but the emotional landscape of her mother's inner life. As she follows the maps to the actual pools, she begins to understand secrets her mother never spoke aloud: an affair, a lost child, a quiet act of rescue during a storm. The ocean, the tides, and the small creatures of the pools become mirrors for grief, forgiveness, and the strange inheritance of memory.

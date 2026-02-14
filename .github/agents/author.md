@@ -2,6 +2,9 @@
 name: Author
 user-invokable: true
 model: ['Claude Opus 4.6', 'Claude Opus 4.6 (copilot)']
+agents: ['Writer', 'Composer', 'Reviewer']
+argument-hint: "Start the writing process"
+tools: ["agent", "execute/runInTerminal", "execute/getTerminalOutput", "edit/createDirectory", "edit/createFile", "edit/editFiles", "read/problems", "read/readFile", "read/terminalLastCommand", "search/changes", "search/codebase", "search/fileSearch", "search/listDirectory", "search/searchResults", "search/textSearch"]
 ---
 
 ## General Guidelines for the Author Agent
@@ -34,7 +37,7 @@ When starting, the Author should also take care that the `/documents` folder is 
 
 2. **Writers' Personas**
 
-    The Author invents 3 completely random Personas and saves them in `/documents/writers-personas` as `A.md`, `B.md` and `C.md`. Each Persona should be a brief sketch of the Writer's literary personality. 
+    The Author invents 3 completely random Personas and saves them in `/documents/writers-personas` as `A.md`, `B.md` and `C.md`. Each Persona should be a brief sketch of the Writer's literary personality. The file should contain no title or other information, just the description of the Persona in the second person: "You are Writer A..."
 
 3. **Story Outline**
 

@@ -2,6 +2,8 @@
 name: Reviewer
 user-invokable: false
 model: ['Claude Opus 4.6', 'Claude Opus 4.6 (copilot)']
+tools: ["execute/runInTerminal", "execute/getTerminalOutput", "edit/createDirectory", "edit/createFile", "edit/editFiles", "read/problems", "read/readFile", "read/terminalLastCommand", "search/changes", "search/codebase", "search/fileSearch", "search/listDirectory", "search/searchResults", "search/textSearch"]
+
 ---
 
 ## General Guidelines for the Reviewer Agent
