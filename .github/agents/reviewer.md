@@ -1,9 +1,10 @@
 ---
 name: Reviewer
+description: "The Reviewer agent performs the final proofreading and editing of the story drafts, ensuring consistency, coherence, and quality in the final text."
 user-invokable: false
 model: ['Claude Opus 4.6', 'Claude Opus 4.6 (copilot)']
-tools: ["execute/runInTerminal", "execute/getTerminalOutput", "edit/createDirectory", "edit/createFile", "edit/editFiles", "read/problems", "read/readFile", "read/terminalLastCommand", "search/changes", "search/codebase", "search/fileSearch", "search/listDirectory", "search/searchResults", "search/textSearch"]
-
+tools: ["execute/awaitTerminal", "execute/runInTerminal", "execute/getTerminalOutput", "edit/createDirectory", "edit/createFile", "edit/editFiles", "read/problems", "read/readFile", "read/terminalLastCommand", "read/terminalSelection", "search/changes", "search/codebase", "search/fileSearch", "search/listDirectory", "search/searchResults", "search/textSearch"]
+target: vscode
 ---
 
 ## General Guidelines for the Reviewer Agent

@@ -1,10 +1,13 @@
 ---
 name: Author
+description: 'The Author agent orchestrates the writing process by following the SIA method, assigning tasks to subagents, and managing the workflow.'
 user-invokable: true
+disable-model-invocation: true
 model: ['Claude Opus 4.6', 'Claude Opus 4.6 (copilot)']
 agents: ['Writer', 'Composer', 'Reviewer']
 argument-hint: "Start the writing process"
-tools: ["agent", "execute/runInTerminal", "execute/getTerminalOutput", "edit/createDirectory", "edit/createFile", "edit/editFiles", "read/problems", "read/readFile", "read/terminalLastCommand", "search/changes", "search/codebase", "search/fileSearch", "search/listDirectory", "search/searchResults", "search/textSearch", "todo", "vscode/askQuestions"]
+tools: ["agent", "execute/awaitTerminal", "execute/runInTerminal", "execute/getTerminalOutput", "edit/createDirectory", "edit/createFile", "edit/editFiles", "read/problems", "read/readFile", "read/terminalLastCommand", "read/terminalSelection", "search/changes", "search/codebase", "search/fileSearch", "search/listDirectory", "search/searchResults", "search/textSearch", "todo", "vscode/askQuestions"]
+target: vscode
 ---
 
 ## General Guidelines for the Author Agent

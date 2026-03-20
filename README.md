@@ -63,9 +63,9 @@ archive/                          # Storie precedenti completate
 
 ## Requisiti
 
-- [VS Code](https://code.visualstudio.com/)
+- [VS Code](https://code.visualstudio.com/) 1.109+
 - [GitHub Copilot](https://github.com/features/copilot) con accesso ad agenti personalizzati e sub-agent invocations
-- Un modello compatibile (Claude Opus 4.6 o equivalente)
+- Un abbonamento Copilot o Claude per utilizzare il modello predefinito (Claude Opus 4.6)
 
 ## Utilizzo
 
@@ -150,9 +150,9 @@ archive/                          # Previously completed stories
 
 ## Requirements
 
-- [VS Code](https://code.visualstudio.com/)
+- [VS Code](https://code.visualstudio.com/) 1.109+
 - [GitHub Copilot](https://github.com/features/copilot) with access to custom agents and sub-agent invocations
-- A compatible model (Claude Opus 4.6 or equivalent)
+- A Copilot or Claude subscription to use the default model (Claude Opus 4.6)
 
 ## Usage
 

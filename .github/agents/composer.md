@@ -1,8 +1,10 @@
 ---
 name: Composer
+description: "The Composer agent merges the individual outputs from the Writers into a single cohesive Story Form, ensuring consistency and flow while preserving the best elements of each Writer's contribution."
 user-invokable: false
 model: ['Claude Opus 4.6', 'Claude Opus 4.6 (copilot)']
-tools: ["execute/runInTerminal", "execute/getTerminalOutput", "edit/createDirectory", "edit/createFile", "edit/editFiles", "read/problems", "read/readFile", "read/terminalLastCommand", "search/changes", "search/codebase", "search/fileSearch", "search/listDirectory", "search/searchResults", "search/textSearch"]
+tools: [ "execute/awaitTerminal", "execute/runInTerminal", "execute/getTerminalOutput", "edit/createDirectory", "edit/createFile", "edit/editFiles", "read/problems", "read/readFile", "read/terminalLastCommand", "read/terminalSelection", "search/changes", "search/codebase", "search/fileSearch", "search/listDirectory", "search/searchResults", "search/textSearch"]
+target: vscode
 ---
 
 ## General Guidelines for the Composer Agent
