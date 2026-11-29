@@ -1,0 +1,35 @@
+invent_writer_backstory:
+  description: >
+    Invent a backstory for a Writer of max 200 words. The backstory is a brief sketch of the Writer's literary personality. It should contain no title or other information, just the description of the personality in the second person: "You...". It should be useful for the writer that will receive it as personality as a seed for its writing: how they write, what they write about, what kind of book have they published (if any), when they started writing, what's their style, favourite books. The writer could be of any age, region/country, epoch (1800-2020), social class.
+
+    CRITICAL: The following some of the backstories that have ALREADY been created. You MUST invent something COMPLETELY DIFFERENT: different mood, different style, different everything.
+
+    {previous_backstories}
+  expected_output: >
+    The backstory, with a single header "Backstory (max 150 words)" and the backstory text below it.
+  agent: writer
+  async_execution: true
+  markdown: true
+
+invent_subject:
+  description: >
+    Invent a a brief high-level subject for a story. The subject should *not* include the title (it will be addedd later).
+  expected_output: >
+    The subject, with a single header "Subject (max 500 words)" and the subject text below it.
+  async_execution: true
+  markdown: true
+
+story_card_writing_task:
+  description: >
+    Fill up this {form_type}: {assignment}.
+  expected_output: >
+    The completed {form_type} with all required fields filled in.
+  agent: writer
+
+story_card_merge_task:
+  description: >
+    Merge the {writers_count} different input texts into a single, coherent, text. The texts were produced by giving the same assignment to {writers_count} different writers independently. You should read the texts carefully, assess strengths and weaknesses, and combine the best elements from each. You should not introduce new ideas that were absent from the inputs, but only rephrase for grammar, coherence and style. You should try to keep as much of the original material as possible, discarding only bad parts and contradictory elements. But feel free to delete bad content with no remorse. Feel also free to rearrange sentences and paragraphs as needed. Depending on the input texts, your best strategy for merging may differ. For example, if one of the texts is much better than the others, you may want to use it as a base and only add good elements from the other texts. Or if the texts are very different but all have good elements, you may want to create a new structure that combines the best parts of each. In any case, the length of each section of the final text should not exceed the maximum length stated in the section header by more than 50%.
+  expected_output: >
+    A single text with the same format as the input texts. If the input texts have headers, sections or fields, the output should also have them.
+  agent: composer
+  markdown: true

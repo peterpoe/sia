@@ -1,0 +1,13 @@
+# Subject (max 500 words)
+
+A woman discovers that her deceased mother left behind a collection of elaborate lie-detection machines in the attic — not the polygraph kind, but strange contraptions built from household objects: a typewriter that jams when you speak untruths near it, a mirror that fogs over when someone in the room is hiding something, a set of wind chimes that ring in different tones depending on the severity of deception. The woman, an insurance fraud investigator by profession, has spent her entire adult life believing her mother was a simple elementary school art teacher who died of a stroke three years ago.
+
+As she begins testing the machines, she realizes they actually work. The typewriter seizes when her husband claims he's "fine" with her working late. The mirror clouds when her teenage daughter says she doesn't know who drew the strange symbols in her notebook. The wind chimes create an unbearable cacophony when the woman herself says out loud, "I loved my mother."
+
+Intrigued and disturbed, she starts investigating her mother's past. She finds blueprints, journals written in a cipher, photographs of her mother with people she's never met — scientists, artists, con artists, a priest who was defrocked for reasons no one will explain. The journals, once decoded, reveal that her mother was part of a secret collective in the 1970s dedicated to creating "empathy engines" — devices that would make human connection more honest, more raw, more impossible to fake.
+
+But the deeper she digs, the more she realizes the machines weren't meant to detect lies told to others. They were built to detect lies we tell ourselves. Her mother's final entry, dated two weeks before her death, reads: "The most dangerous machine is the one I never built — the device that would show you who you'd be if you'd been honest your whole life. I think it would kill us all to see it."
+
+The woman must decide whether to destroy the machines (as her mother's will mysteriously suggests) or to use them — on herself, on her family, on the world that seems increasingly built on necessary fictions. She begins to suspect her mother's death wasn't a stroke at all, but something the machines revealed. And she starts to wonder: if she points the ultimate truth-machine at her own life, will she survive what it shows her?
+
+At its core, this is a story about the infrastructure of honesty — about whether we're built to withstand complete truth, about the lies that hold families together, about inheritance as a form of haunting, and about what it means to truly know another person, starting with the woman who raised you.

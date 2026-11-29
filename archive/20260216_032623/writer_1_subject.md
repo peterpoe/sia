@@ -1,0 +1,13 @@
+# Subject (max 500 words)
+
+A mid-level bureaucrat at the Department of Dimensional Permits discovers that reality itself requires paperwork to function — every sunrise must be authorized in triplicate, every raindrop needs an environmental impact assessment, and gravity operates on a renewable license that expires every fiscal quarter. For centuries, an ancient order of clerks has been processing these cosmic forms in a vast basement archive beneath Geneva, maintaining the fundamental laws of physics through meticulous documentation.
+
+When our protagonist accidentally stamps "DENIED" on Form 1138-Theta (the permit for causality in the Northwest European sector), time begins flowing backwards every Tuesday between 2 PM and 4 PM in a three-kilometer radius. Desperate to fix her mistake before the Audit Committee notices, she must navigate seventeen levels of celestial bureaucracy, each governed by increasingly abstract regulations written in languages that predate human consciousness.
+
+Her quest leads her through the Filing Cabinets of Destiny, where every possible future is stored in manila folders color-coded by probability; the Department of Impossible Requests, where paradoxes are processed by clerks who exist and don't exist simultaneously; and finally to the Office of the First Signature, where the original cosmic permit-giver has been waiting on hold for the past four billion years.
+
+Along the way, she discovers that the universe's operating budget is severely overextended, that entropy is just accumulated paperwork that no one has bothered to file properly, and that the Big Bang was actually a bureaucratic tantrum thrown by a frustrated intern who couldn't find the right form to authorize nothingness.
+
+The story explores the mundane terror of being responsible for systems you don't fully understand, the existential weight of small mistakes with cosmic consequences, and the peculiar heroism required to keep reality running one completed form at a time. It asks the fundamental question: if the universe requires permission to exist, who gave the first permission, and was it submitted by the deadline?
+
+Ultimately, she learns that her "mistake" was no accident — causality has been filing appeals to run backwards on Tuesdays for millennia, tired of always moving in the same direction, and she was simply the first clerk brave enough (or careless enough) to approve it. The real bureaucratic nightmare isn't maintaining order, but recognizing when the system itself needs to change, and having the courage to stamp "APPROVED" on the impossible.

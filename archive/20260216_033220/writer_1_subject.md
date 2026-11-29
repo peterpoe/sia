@@ -1,0 +1,15 @@
+# Subject (max 500 words)
+
+A competitive ice sculptor discovers that every sculpture she carves becomes a portal to a parallel version of her life—but only while the ice remains frozen. The portals show her the paths she didn't take: the version who stayed in Seoul instead of moving to Toronto, the one who married her college girlfriend instead of leaving her, the one who became a surgeon like her father wanted, the one who never survived the car accident at nineteen.
+
+At first, she uses the sculptures strategically, stealing small advantages from her other selves—a business contact here, a recipe there, the memory of a conversation that went better in another timeline. She wins competitions by carving what she's seen in the other worlds, by knowing which forms will move judges to tears because somewhere, in some version of reality, those forms already mattered.
+
+But the portals only last as long as the ice. In competition halls kept at precise temperatures, she has hours. In summer streets, minutes. And she becomes addicted to watching, to seeing all the ways her life could have been better, worse, completely different. She begins sabotaging her own work, keeping sculptures frozen longer, stealing refrigeration trucks, breaking into ice hotels in the off-season.
+
+The other versions of herself start to notice. They begin carving back. Soon, she's receiving messages through the melting ice—warnings, pleas, accusations. One version begs her to stop looking, says the portals are destabilizing something fundamental. Another version offers a trade: a single choice, unmade in both timelines simultaneously. A third version just screams.
+
+The story follows her preparation for the World Ice Sculpture Championship in Harbin, where she plans to carve her masterpiece: a sculpture so large, so complex, that it will open portals to every version of herself simultaneously. She believes that if she can see them all at once, she'll finally know which life was the right one, which choice was the mistake that sent everything wrong.
+
+But ice melts. It always melts. And the more portals she opens, the more she realizes that every version of herself is doing the same thing—standing in front of their own frozen portals, staring back, believing that some other version got it right.
+
+The championship sculpture takes forty hours to carve in sub-zero temperatures. When it's finished, when all the portals open at once, she doesn't see clarity. She sees infinite regret, infinite longing, infinite women who cannot accept the life they carved for themselves. And then the judging lights come on, the temperature rises half a degree, and she has to choose: step through one of the portals before they close, or stay, and watch them all melt, and finally accept that this—this specific, unrepeatable life—is the only one she'll ever actually live.

@@ -1,0 +1,15 @@
+# Subject (max 500 words)
+
+In a coastal town where the tide operates on a schedule no one can predict—sometimes twice daily, sometimes not for weeks—a community has learned to live in permanent anticipation. The fishermen check their boots each morning not knowing if the harbor will be full or a cracked basin of mud. The schoolchildren are taught to swim before they learn to write, because you never know when the sea will arrive during mathematics.
+
+At the center of this uncertainty lives an elderly lighthouse keeper named Marwen, who has kept the beam turning for forty-three years despite the fact that the lighthouse now stands seven miles inland. The sea abandoned it in 1981, or perhaps 1983—no one remembers exactly. But Marwen continues her nightly ritual, climbing the spiral stairs at dusk, lighting the lamp, keeping watch over dry fields and sheep pastures, because she believes the ocean is simply late, not gone.
+
+Her granddaughter, Cora, a marine biologist who has returned home after a decade away, finds this devotion unbearable. She's come back with instruments and data, determined to prove that the tidal patterns follow quantum probability models, that chaos has rules, that her grandmother's vigil is beautiful but pointless. She sets up equipment on the beach, measures salinity in phantom waves, charts the moon's pull on water that isn't there.
+
+But the town's children have a different theory. They've discovered that when they tell stories about the sea—elaborate tales of underwater cities, of fish that swim through air, of mermaids who collect lost buttons—the tide responds. Not immediately. Not predictably. But it responds. A story about a drowned circus might bring the water back for an hour at midnight. A legend about a ship made of glass might keep it away for nine days.
+
+The mayor, a pragmatic woman who runs a bed-and-breakfast that advertises "possibly beachfront views," wants to monetize this phenomenon. She proposes a festival, a competition, a systematic approach to story-induced tides. Cora insists on scientific controls. Marwen simply keeps her lighthouse burning, saying nothing, watching everything.
+
+The tension breaks when a cruise ship appears on the horizon—an impossible horizon, because there's no water deep enough for miles. It sits there, landlocked and gleaming, full of passengers who wave from the decks, who seem unaware they're stranded on grass. No one can reach it. No one can explain it. And that night, for the first time in memory, the tide comes in fierce and certain, rising past the lighthouse, past the town square, turning every street into a canal.
+
+The question becomes: Was it the ship's arrival that summoned the water, or was it the collective act of witnessing—of seeing something impossible and accepting it—that finally called the ocean home?
