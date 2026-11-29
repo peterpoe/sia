@@ -2,7 +2,7 @@
 
 *AI-assisted Fiction is bad. But how far can we go without any human input? Turns out, it doesn't even start. Will update if RSI gets anywhere closer to "creativity."*
 
-An experiment in automating SIC (Scrittura Industriale Collettiva), a collaborative-writing method used to produce a novel with 115 authors, as a multi-agent flow built on [CrewAI](https://crewai.com).
+An experiment in automating [SIC (Scrittura Industriale Collettiva)](https://www.scritturacollettiva.org/), a collaborative-writing method used to produce a novel with 115 authors, as a multi-agent flow built on [CrewAI](https://crewai.com).
 
 ## How it works
 
